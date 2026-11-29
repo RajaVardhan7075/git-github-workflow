@@ -1,0 +1,396 @@
+/* ==============================
+   1. Global Styles
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #0d1117;
+    --card-background: #161b22;
+    --primary: #58a6ff;
+    --text: #f0f6fc;
+    --secondary-text: #8b949e;
+    --border: #30363d;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* ==============================
+   2. Navigation Bar
+============================== */
+
+header {
+    width: 100%;
+    background: rgba(13, 17, 23, 0.95);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--secondary-text);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* ==============================
+   3. Hero Section
+============================== */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 25px;
+    background:
+        radial-gradient(circle at top, #172b45 0%, transparent 55%);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.tagline {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--secondary-text);
+    font-size: 17px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--primary);
+    color: #0d1117;
+}
+
+.primary-btn:hover {
+    background: #79bdff;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.secondary-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* ==============================
+   4. Common Sections
+============================== */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 85px 25px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: var(--secondary-text);
+}
+
+/* ==============================
+   5. Information Cards
+============================== */
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.info-card {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
+.info-card h3 {
+    color: var(--primary);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    color: var(--secondary-text);
+    font-size: 15px;
+}
+
+/* ==============================
+   6. Workflow Section
+============================== */
+
+.workflow-section {
+    max-width: 100%;
+    background: #111820;
+}
+
+.workflow-section .section-heading,
+.workflow-container {
+    max-width: 1150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.workflow-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.workflow-step {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.workflow-step span {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.workflow-step h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.workflow-step p {
+    color: var(--secondary-text);
+    font-size: 14px;
+}
+
+/* ==============================
+   7. Git Commands
+============================== */
+
+.commands-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.command-card {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 23px;
+    position: relative;
+}
+
+.command-card code {
+    display: block;
+    color: #7ee787;
+    font-size: 15px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+    margin-bottom: 13px;
+}
+
+.command-card p {
+    color: var(--secondary-text);
+    font-size: 14px;
+    min-height: 45px;
+    margin-bottom: 18px;
+}
+
+.copy-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--primary);
+    padding: 7px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.copy-btn:hover {
+    background: var(--primary);
+    color: #0d1117;
+}
+
+/* ==============================
+   8. About Section
+============================== */
+
+.about-section {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+
+/* ==============================
+   9. Footer
+============================== */
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 25px;
+    color: var(--secondary-text);
+    font-size: 13px;
+}
+
+footer p + p {
+    margin-top: 5px;
+}
+
+/* ==============================
+   10. Responsive Design
+============================== */
+
+@media (max-width: 900px) {
+
+    .cards-container,
+    .commands-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .workflow-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 60px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .cards-container,
+    .commands-container,
+    .workflow-container {
+        grid-template-columns: 1fr;
+    }
+
+}
