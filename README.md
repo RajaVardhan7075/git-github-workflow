@@ -4,3 +4,5 @@
 - Git repository initialized.
 - First commit created.
 - Feature development started.
+
+Project Title: Git and GitHub Mastery
