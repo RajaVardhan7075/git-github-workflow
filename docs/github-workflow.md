@@ -189,3 +189,30 @@ git push origin main
 ## Conclusion
 
 GitHub provides a platform for hosting repositories and collaborating on software projects. Understanding remote repositories, pushing, pulling, cloning, Issues, Pull Requests, and GitHub Pages is essential for modern development.
+
+
+## GitHub Issues and Pull Requests
+
+### Issues
+GitHub Issues are used to report bugs, suggest improvements, and track project tasks.
+
+Example:
+- Create an issue to improve project documentation.
+- Assign the issue to a contributor and track its progress.
+
+### Pull Requests
+A Pull Request (PR) is used to propose changes from one branch to another branch.
+
+Steps:
+1. Create a feature branch.
+2. Make the required changes.
+3. Commit the changes.
+4. Push the feature branch to GitHub.
+5. Create a Pull Request.
+6. Review and merge the Pull Request.
+
+### Linking Issues with Pull Requests
+Use `Closes #issue-number` in a Pull Request description to automatically close the linked issue after merging.
+
+Example:
+`Closes #2`
