@@ -8,3 +8,5 @@
 Project Title: Git and GitHub Workflow
 
 Learning Git commands through practical implementation.
+
+Project hosted and managed using Git and GitHub.
