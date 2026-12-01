@@ -6,3 +6,5 @@
 - Feature development started.
 
 Project Title: Git and GitHub Workflow
+
+Learning Git commands through practical implementation.
